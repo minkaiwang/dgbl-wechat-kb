@@ -17,10 +17,10 @@ from build_fulltext_dataset import (
 from kb_common import jsonl_load
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-EXPECTED_ARTICLE_COUNT = 475
+EXPECTED_ARTICLE_COUNT = 555
 MAX_PUBLIC_FILE_BYTES = 20 * 1024 * 1024
 EXPECTED_ACCOUNT_NAME = "数字游戏学习研究"
-EXPECTED_RELEASE_VERSION = "0.2.0"
+EXPECTED_RELEASE_VERSION = "0.3.0"
 
 PUBLIC_METADATA_FIELDS = {
     "schema_version",
@@ -74,16 +74,17 @@ REQUIRED_RELEASE_FILES = {
     "data/articles.jsonl",
     "data/content-license.json",
     "data/import-status.jsonl",
+    "docs/assets/readme-analytics.svg",
     "docs/assets/readme-overview.svg",
     "docs/catalog.md",
     "docs/catalog-public.md",
     "docs/dataset.md",
     "docs/llms.txt",
     "reports/fulltext-redactions.csv",
-    "reports/public-release-v0.2.0.md",
-    "reports/readme-svg-v0.2.0.md",
-    "reports/release-notes-v0.2.0.md",
-    "reports/text-authorization-v0.2.0.md",
+    "reports/public-release-v0.3.0.md",
+    "reports/readme-svg-v0.3.0.md",
+    "reports/release-notes-v0.3.0.md",
+    "reports/text-authorization-v0.3.0.md",
     "scripts/apply_text_license.py",
     "scripts/build_fulltext_dataset.py",
     "scripts/build_release_assets.py",
@@ -254,7 +255,7 @@ def validate_content_license(value: object, expected_count: int) -> list[str]:
     errors: list[str] = []
     expected = {
         "schema_version": 1,
-        "authorization_date": "2026-08-15",
+        "authorization_date": "2026-12-05",
         "account_name": EXPECTED_ACCOUNT_NAME,
         "licensor_credit": EXPECTED_LICENSOR,
         "license": EXPECTED_TEXT_LICENSE,

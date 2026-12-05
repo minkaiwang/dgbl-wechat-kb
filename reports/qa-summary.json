@@ -3,10 +3,10 @@
   "profile_snapshot_label": "用户提供的主页截图（最新可见编号 482）",
   "album_count_at_profile_snapshot": 474,
   "profile_to_album_gap": 12,
-  "album_inventory_count": 475,
-  "album_items_added_since_profile_snapshot": 1,
+  "album_inventory_count": 555,
+  "album_items_added_since_profile_snapshot": 81,
   "current_profile_count_reverified": false,
-  "maximum_numbered_issue": 483,
+  "maximum_numbered_issue": 562,
   "numbered_issue_gaps": [
     3,
     94,
@@ -93,12 +93,13 @@
   "unnumbered_album_items": [
     "wx-2247494425-1",
     "wx-2247502293-1",
-    "wx-2247502601-1"
+    "wx-2247502601-1",
+    "wx-2247502818-1"
   ],
   "import_status_counts": {
-    "imported": 475
+    "imported": 555
   },
-  "markdown_article_count": 475,
+  "markdown_article_count": 555,
   "duplicate_markdown_ids": [],
   "duplicate_source_urls": [],
   "remote_image_markdown_files": [],
@@ -109,9 +110,9 @@
   "state_without_inventory": [],
   "imported_state_to_markdown_difference": 0,
   "qa_review_count": 0,
-  "content_rights_authorized_count": 475,
+  "content_rights_authorized_count": 555,
   "content_rights_pending_count": 0,
-  "asset_rights_pending_count": 475,
-  "unique_image_count": 7168,
-  "image_occurrence_count": 14334
+  "asset_rights_pending_count": 555,
+  "unique_image_count": 7581,
+  "image_occurrence_count": 14750
 }

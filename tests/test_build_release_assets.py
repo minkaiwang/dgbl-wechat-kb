@@ -11,8 +11,8 @@ from build_release_assets import build_release_assets
 from jsonschema import Draft202012Validator, FormatChecker
 
 ROOT = Path(__file__).resolve().parents[1]
-METADATA_BASE_NAME = "dgbl-wechat-metadata-v0.2.0"
-FULLTEXT_BASE_NAME = "dgbl-wechat-fulltext-v0.2.0"
+METADATA_BASE_NAME = "dgbl-wechat-metadata-v0.3.0"
+FULLTEXT_BASE_NAME = "dgbl-wechat-fulltext-v0.3.0"
 
 
 def digest(path: Path) -> str:
@@ -20,7 +20,7 @@ def digest(path: Path) -> str:
 
 
 def test_release_assets_are_complete_and_self_describing(tmp_path: Path) -> None:
-    result = build_release_assets(ROOT, tmp_path, requested_version="0.2.0")
+    result = build_release_assets(ROOT, tmp_path, requested_version="0.3.0")
     expected_names = {
         f"{METADATA_BASE_NAME}.jsonl",
         f"{METADATA_BASE_NAME}.csv",
@@ -32,7 +32,7 @@ def test_release_assets_are_complete_and_self_describing(tmp_path: Path) -> None
         "SHA256SUMS.txt",
     }
     assert {Path(path).name for path in result["assets"]} == expected_names
-    assert result["records"] == 475
+    assert result["records"] == 555
 
     jsonl_rows = [
         json.loads(line)
@@ -40,16 +40,16 @@ def test_release_assets_are_complete_and_self_describing(tmp_path: Path) -> None
         .read_text(encoding="utf-8")
         .splitlines()
     ]
-    assert len(jsonl_rows) == 475
+    assert len(jsonl_rows) == 555
     assert jsonl_rows[0]["position"] == 1
-    assert jsonl_rows[-1]["position"] == 475
+    assert jsonl_rows[-1]["position"] == 555
 
     assert jsonl_rows[0]["schema_version"] == 2
     assert jsonl_rows[0]["content_rights"] == "CC-BY-NC-4.0"
 
     csv_text = (tmp_path / f"{METADATA_BASE_NAME}.csv").read_text(encoding="utf-8-sig")
     csv_rows = list(csv.DictReader(io.StringIO(csv_text)))
-    assert len(csv_rows) == 475
+    assert len(csv_rows) == 555
     assert csv_rows[0]["article_id"] == jsonl_rows[0]["article_id"]
 
     schema = json.loads(
@@ -69,7 +69,7 @@ def test_release_assets_are_complete_and_self_describing(tmp_path: Path) -> None
         package_manifest = json.loads(
             archive.read(f"{METADATA_BASE_NAME}/MANIFEST.json")
         )
-        assert package_manifest["record_count"] == 475
+        assert package_manifest["record_count"] == 555
         assert package_manifest["metadata_license"] == "CC-BY-4.0"
 
     fulltext_rows = [
@@ -78,7 +78,7 @@ def test_release_assets_are_complete_and_self_describing(tmp_path: Path) -> None
         .read_text(encoding="utf-8")
         .splitlines()
     ]
-    assert len(fulltext_rows) == 475
+    assert len(fulltext_rows) == 555
     assert fulltext_rows[0]["content_rights"] == "CC-BY-NC-4.0"
     assert fulltext_rows[0]["image_policy"] == "placeholder"
     assert fulltext_rows[0]["body_markdown"]
@@ -96,13 +96,13 @@ def test_release_assets_are_complete_and_self_describing(tmp_path: Path) -> None
         article_names = {
             name for name in names if name.startswith(f"{FULLTEXT_BASE_NAME}/articles/")
         }
-        assert len(article_names) == 475
+        assert len(article_names) == 555
         assert f"{FULLTEXT_BASE_NAME}/article-fulltext.jsonl" in names
         assert f"{FULLTEXT_BASE_NAME}/TEXT-LICENSE.md" in names
         fulltext_manifest = json.loads(
             archive.read(f"{FULLTEXT_BASE_NAME}/MANIFEST.json")
         )
-        assert fulltext_manifest["record_count"] == 475
+        assert fulltext_manifest["record_count"] == 555
         assert fulltext_manifest["text_license"] == "CC-BY-NC-4.0"
         assert fulltext_manifest["included_image_files"] == 0
 

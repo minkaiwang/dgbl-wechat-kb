@@ -104,7 +104,7 @@ def fulltext_record(path: Path, root: Path) -> dict:
     return record
 
 
-def collect_fulltext(root: Path, expected_count: int = 475) -> list[dict]:
+def collect_fulltext(root: Path, expected_count: int = 555) -> list[dict]:
     paths = sorted((root / "docs" / "articles").rglob("*.md"))
     paths = [path for path in paths if path.name != "index.md"]
     rows = [fulltext_record(path, root) for path in paths]
@@ -146,7 +146,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--output", type=Path, default=PROJECT_ROOT / "output" / "article-fulltext.jsonl"
     )
-    parser.add_argument("--expected-count", type=int, default=475)
+    parser.add_argument("--expected-count", type=int, default=555)
     return parser
 
 

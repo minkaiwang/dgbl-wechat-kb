@@ -145,7 +145,7 @@ def fulltext_package_readme(version: str, release_date: str) -> str:
 
 ## 文件
 
-- `articles/`：按年份保存的 475 篇 Markdown 正文。
+- `articles/`：按年份保存的 {EXPECTED_ARTICLE_COUNT} 篇 Markdown 正文。
 - `article-fulltext.jsonl`：每行一篇文章，正文位于 `body_markdown`。
 - `article-fulltext.schema.json`：单条全文 JSONL 记录的 JSON Schema。
 - `catalog.md`：可点击的文章目录。

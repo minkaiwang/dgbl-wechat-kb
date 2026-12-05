@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="540" viewBox="0 0 1280 540" role="img" aria-labelledby="title desc">
+  <title id="title">数字游戏学习研究知识库 v0.3.0 语料分布与版本增长统计</title>
+  <desc id="desc">展示 555 篇文章按年度（2024年17篇、2025年293篇、2026年245篇）与研究栏目（数字游戏学习353篇、游戏化学习111篇等）的真实分布。</desc>
+
+  <rect width="1280" height="540" rx="24" fill="#FAF8F3"/>
+  <rect x="1" y="1" width="1278" height="538" rx="23" fill="none" stroke="#E2DAC8" stroke-width="2"/>
+
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Arial, sans-serif">
+    <!-- Top Header Strip -->
+    <text x="48" y="50" fill="#1A2421" font-size="24" font-weight="800">语料全景统计 · v0.3.0（N = 555 篇，实时汇总自 data/articles.jsonl）</text>
+    <text x="48" y="76" fill="#5D6B65" font-size="15">覆盖 2024-07-11 至 2026-12-05 · 累计 2,151,877 字符（篇均 3,877 字）· 较 v0.2.0 净增 80 篇</text>
+
+    <!-- LEFT CARD: Annual Growth & Release Milestones -->
+    <rect x="48" y="100" width="564" height="364" rx="16" fill="#FFFFFF" stroke="#E4DEC9" stroke-width="2"/>
+    <text x="76" y="138" fill="#1A2421" font-size="19" font-weight="700">年度收录分布（2024—2026）</text>
+    <text x="76" y="160" fill="#687570" font-size="13">按微信公开合集文章发布年份统计（2026 年持续更新至 12 月 5 日）</text>
+
+    <!-- Grid lines -->
+    <g stroke="#EFECE2" stroke-width="1">
+      <line x1="92" y1="204" x2="576" y2="204"/>
+      <line x1="92" y1="252" x2="576" y2="252"/>
+      <line x1="92" y1="300" x2="576" y2="300"/>
+      <line x1="92" y1="348" x2="576" y2="348"/>
+    </g>
+    <line x1="92" y1="364" x2="576" y2="364" stroke="#D2CBB8" stroke-width="1.5"/>
+
+    <!-- Bar 2024: 17 / 300 * 160 = 9px (min visible 14px) -->
+    <rect x="136" y="346" width="84" height="18" rx="6" fill="#89B9D8"/>
+    <text x="178" y="336" fill="#1B5B82" font-size="18" font-weight="800" text-anchor="middle">17 篇</text>
+    <text x="178" y="388" fill="#3B4742" font-size="15" font-weight="700" text-anchor="middle">2024 年</text>
+    <text x="178" y="406" fill="#74807B" font-size="12" text-anchor="middle">7–12 月起步</text>
+
+    <!-- Bar 2025: 293 / 300 * 160 = 156px -->
+    <rect x="292" y="208" width="84" height="156" rx="8" fill="#1E7458"/>
+    <text x="334" y="198" fill="#14563F" font-size="18" font-weight="800" text-anchor="middle">293 篇</text>
+    <text x="334" y="388" fill="#3B4742" font-size="15" font-weight="700" text-anchor="middle">2025 年</text>
+    <text x="334" y="406" fill="#74807B" font-size="12" text-anchor="middle">全年高频沉淀</text>
+
+    <!-- Bar 2026: 245 / 300 * 160 = 131px -->
+    <rect x="448" y="233" width="84" height="131" rx="8" fill="#E0A024"/>
+    <text x="490" y="223" fill="#9A5E08" font-size="18" font-weight="800" text-anchor="middle">245 篇</text>
+    <text x="490" y="388" fill="#3B4742" font-size="15" font-weight="700" text-anchor="middle">2026 年</text>
+    <text x="490" y="406" fill="#74807B" font-size="12" text-anchor="middle">含 v0.3.0 新增 80 篇</text>
+
+    <!-- Version Milestone Pill Strip -->
+    <rect x="76" y="422" width="508" height="30" rx="8" fill="#F5F3EA"/>
+    <text x="330" y="442" fill="#46544E" font-size="13" font-weight="600" text-anchor="middle">版本演进：v0.1.0 (474 元数据)  →  v0.2.0 (475 全文)  →  v0.3.0 (555 全文 · +80)</text>
+
+    <!-- RIGHT CARD: Series / Topic Horizontal Bars -->
+    <rect x="636" y="100" width="596" height="364" rx="16" fill="#FFFFFF" stroke="#E4DEC9" stroke-width="2"/>
+    <text x="664" y="138" fill="#1A2421" font-size="19" font-weight="700">核心研究栏目分布（N = 555）</text>
+    <text x="664" y="160" fill="#687570" font-size="13">由标题栏目解析汇总，覆盖数字游戏学习、游戏化、严肃游戏、桌游与教育元宇宙</text>
+
+    <!-- Horizontal Bar Rows (max width 320px = 353) -->
+    <!-- Row 1: 数字游戏学习 353 (63.6%) -->
+    <text x="664" y="206" fill="#1E2824" font-size="15" font-weight="700">数字游戏学习</text>
+    <rect x="786" y="190" width="316" height="22" rx="6" fill="#124E8C"/>
+    <text x="1114" y="206" fill="#124E8C" font-size="14" font-weight="700">353 (63.6%)</text>
+
+    <!-- Row 2: 游戏化学习 111 (20.0%) -> 99px -->
+    <text x="664" y="250" fill="#1E2824" font-size="15" font-weight="700">游戏化学习</text>
+    <rect x="786" y="234" width="100" height="22" rx="6" fill="#1E7458"/>
+    <text x="898" y="250" fill="#1E7458" font-size="14" font-weight="700">111 (20.0%)</text>
+
+    <!-- Row 3: 数字游戏 25 (4.5%) -> 28px -->
+    <text x="664" y="294" fill="#1E2824" font-size="15" font-weight="700">数字游戏</text>
+    <rect x="786" y="278" width="32" height="22" rx="6" fill="#2B8A9E"/>
+    <text x="830" y="294" fill="#246F80" font-size="14" font-weight="700">25 (4.5%)</text>
+
+    <!-- Row 4: 元宇宙 21 (3.8%) -> 24px -->
+    <text x="664" y="338" fill="#1E2824" font-size="15" font-weight="700">元宇宙</text>
+    <rect x="786" y="322" width="26" height="22" rx="6" fill="#E0A024"/>
+    <text x="824" y="338" fill="#9A5E08" font-size="14" font-weight="700">21 (3.8%)</text>
+
+    <!-- Row 5: 教育元宇宙 18 (3.2%) -> 21px -->
+    <text x="664" y="382" fill="#1E2824" font-size="15" font-weight="700">教育元宇宙</text>
+    <rect x="786" y="366" width="22" height="22" rx="6" fill="#9B4C62"/>
+    <text x="820" y="382" fill="#8C3D53" font-size="14" font-weight="700">18 (3.2%)</text>
+
+    <!-- Row 6: 其他专题 27 (4.9%) -> 34px -->
+    <text x="664" y="426" fill="#1E2824" font-size="15" font-weight="700">严肃游戏等专题</text>
+    <rect x="786" y="410" width="35" height="22" rx="6" fill="#6F8C58"/>
+    <text x="833" y="426" fill="#4E6B3A" font-size="14" font-weight="700">27 (4.9%) · 含严肃游戏 / 桌游 / 密室 / 特殊篇</text>
+
+    <!-- Bottom Highlight Strip -->
+    <rect x="48" y="482" width="1184" height="38" rx="10" fill="#EFF4F0" stroke="#CFE3D5" stroke-width="1.2"/>
+    <text x="640" y="506" fill="#1A5C38" font-size="14" font-weight="600" text-anchor="middle">v0.3.0 亮点：新增第 552–555 篇为全新精读骨架（篇均 5,128 字，含 6 步论文结构、证据边界与期刊档案）· 全库 555/555 自动 QA 通过</text>
+  </g>
+</svg>

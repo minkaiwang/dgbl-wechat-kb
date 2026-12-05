@@ -341,7 +341,7 @@ def run(args: argparse.Namespace) -> dict:
         ),
         "",
         (
-            "公众号所有者已确认“靓点迷人”为作者网名，并将当前 475 篇原创文字按 "
+            f"公众号所有者已确认“靓点迷人”为作者网名，并将当前 {summary['content_rights_authorized_count']} 篇原创文字按 "
             "CC BY-NC 4.0 授权。图片及其他第三方素材仍保持原有权利状态，公开版只保留文字占位符。"
         ),
     ]
